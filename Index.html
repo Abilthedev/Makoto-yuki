@@ -1,0 +1,133 @@
+<!doctype html>
+
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Makoto Yuki — Persona 3</title>
+  <meta name="description" content="Website sederhana yang menjelaskan siapa Makoto Yuki, protagonis dari franchise Persona 3." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1720;--muted:#9aa6b2;--accent:#7dd3fc}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:linear-gradient(180deg,#071022 0%, #081427 100%); color:#e6eef6; line-height:1.5}
+    .container{max-width:960px;margin:32px auto;padding:20px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:8px;background:linear-gradient(135deg,#1e293b 0,#0b1220 100%);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);font-size:20px;box-shadow:0 6px 18px rgba(0,0,0,0.6)}
+    h1{font-size:26px;margin:0}
+    p.lead{color:var(--muted);margin:8px 0 18px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:14px}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:18px}
+    .card{background:rgba(255,255,255,0.02);border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .profile-pic{width:100%;height:220px;background:linear-gradient(90deg,#0f1724 0,#04283a 100%);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px}
+    ul.meta{list-style:none;padding:0;margin:12px 0 0;color:var(--muted)}
+    ul.meta li{margin:6px 0}
+    h2{margin-top:0}
+    .abilities{display:flex;flex-wrap:wrap;gap:10px}
+    .chip{background:rgba(255,255,255,0.03);padding:8px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:13px}
+    .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+    .img{height:120px;border-radius:8px;background:linear-gradient(180deg,#041422,#062235);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#60a5fa);color:#022; font-weight:700;text-decoration:none}
+    @media(max-width:880px){.grid{grid-template-columns:1fr}.profile-pic{height:180px}.container{margin:18px;padding:14px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">P3</div>
+        <div>
+          <h1>Makoto Yuki</h1>
+          <p class="lead">Protagonis utama dalam adaptasi Persona 3 — silent protagonist yang dikenal dari film dan beberapa media resmi.</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">Tentang</a>
+        <a href="#abilities">Kemampuan</a>
+        <a href="#gallery">Galeri</a>
+      </nav>
+    </header><main class="grid">
+  <section>
+    <article class="card" id="about">
+      <h2>Tentang Makoto Yuki</h2>
+      <div class="profile-pic">Gambar Makoto Yuki (letakkan file <code>images/makoto.jpg</code> di folder)</div>
+      <p style="margin-top:12px;color:var(--muted)">Makoto Yuki adalah nama yang digunakan untuk protagonis dari <em>Persona 3</em> dalam beberapa adaptasi resmi, khususnya adaptasi film/animasi. Dalam permainan aslinya, protagonis awalnya adalah karakter tanpa nama yang dapat diberi nama pemain; nama lain yang sering dikaitkan dengan protagonis ini adalah <strong>Minato Arisato</strong> (digunakan dalam beberapa adaptasi lain). Makoto terkenal karena sikap tenang, peranannya sebagai anggota SEES (Specialized Extracurricular Execution Squad), dan kemampuannya untuk memanggil Persona.</p>
+
+      <h3 style="margin-top:10px">Peran dalam cerita</h3>
+      <ul class="meta">
+        <li><strong>Organisasi:</strong> SEES</li>
+        <li><strong>Peran:</strong> Protagonis / Pemimpin tak resmi</li>
+        <li><strong>Senjata khas:</strong> Evoker (alat untuk memanggil Persona)</li>
+        <li><strong>Latar:</strong> Kota Iwatodai, periode "Dark Hour"</li>
+      </ul>
+
+      <h3 style="margin-top:14px">Ringkasan singkat</h3>
+      <p class="lead" style="margin:6px 0 0">Makoto memimpin SEES dalam menghadapi ancaman bayangan (Shadows) dan misteri "Dark Hour" — jam rahasia di mana makhluk dari dunia lain muncul. Perjalanan ceritanya mengangkat tema kehilangan, identitas, dan menghadapi realitas yang menyakitkan.</p>
+    </article>
+
+    <article class="card" id="abilities" style="margin-top:18px">
+      <h2>Kemampuan & Persona</h2>
+      <p class="lead">Sebagai protagonis, Makoto dapat memanggil banyak Persona berbeda. Ini memungkinkannya menyesuaikan gaya tempur berdasarkan kebutuhan tim.</p>
+      <div class="abilities">
+        <div class="chip">Pemanggilan Persona</div>
+        <div class="chip">Fusion (menggabungkan Persona)</div>
+        <div class="chip">Sihir elemental</div>
+        <div class="chip">Keterampilan fisik</div>
+        <div class="chip">Support / buff & debuff</div>
+      </div>
+
+      <h4 style="margin-top:12px">Persona terkenal</h4>
+      <ul class="meta">
+        <li><strong>Orpheus:</strong> Persona awal yang sering dikaitkan dengan protagonis.</li>
+        <li><strong>Thanatos</strong> & <strong>Messiah</strong>: Persona yang muncul di jalur cerita tertentu.</li>
+      </ul>
+    </article>
+
+    <article class="card" style="margin-top:18px">
+      <h2>Adaptasi & media</h2>
+      <p class="lead">Makoto Yuki muncul di beberapa media: game (Persona 3, Persona 3 Portable dengan variasi nama), adaptasi manga, dan trilogi film animasi <em>Persona 3 The Movie</em>. Ia juga tampil sebagai karakter tamu di beberapa judul lain dalam seri atau spin-off.</p>
+    </article>
+  </section>
+
+  <aside>
+    <div class="card">
+      <h3>Galeri singkat</h3>
+      <div class="gallery" id="gallery">
+        <div class="img">Artwork 1 (taruh di <code>images/1.jpg</code>)</div>
+        <div class="img">Artwork 2 (taruh di <code>images/2.jpg</code>)</div>
+        <div class="img">Screenshot 1 (taruh di <code>images/3.jpg</code>)</div>
+        <div class="img">Screenshot 2 (taruh di <code>images/4.jpg</code>)</div>
+      </div>
+      <p style="margin-top:10px;color:var(--muted);font-size:13px">Catatan: apabila kamu ingin menggunakan gambar resmi, pastikan memeriksa hak cipta sebelum mempublikasikan.</p>
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <h3>Unduh / Host</h3>
+      <p class="lead">File ini bisa langsung diupload ke GitHub Pages, Netlify, atau Vercel.</p>
+      <a class="btn" href="#" onclick="alert('Untuk hosting: buat repo bernama username.github.io lalu upload file ini sebagai index.html')">Cara cepat ke GitHub Pages</a>
+    </div>
+
+    <div class="card" style="margin-top:14px;text-align:center">
+      <h4>Mau modifikasi?</h4>
+      <p style="color:var(--muted)">Ganti teks, tambahkan gambar, atau ubah warna sesuai selera. Kalau mau, aku bisa bantu buatkan versi berbahasa Inggris atau versi sederhana untuk ponsel.</p>
+    </div>
+  </aside>
+</main>
+
+<footer>
+  <p>Hak isi: Informasi singkat tentang Makoto Yuki untuk tujuan edukasi / penggemar. Tidak dimaksudkan menggantikan sumber resmi.</p>
+</footer>
+
+  </div>  <script>
+    // Script kecil: smooth scroll untuk tautan
+    document.querySelectorAll('nav a').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const id = a.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+      });
+    });
+  </script></body>
+  </html>
